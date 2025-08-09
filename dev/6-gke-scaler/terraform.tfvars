@@ -1,0 +1,5 @@
+project_id   = "proptuity-webapp-dev"
+region       = "us-central1"
+location     = "us-central1"
+cluster_id   = "proptuity-gke-dev"
+node_pool_id = "proptuity-gke-nodepool-dev"

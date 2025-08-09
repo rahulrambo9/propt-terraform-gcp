@@ -1,0 +1,13 @@
+project_id             = "proptuity-webapp-dev"
+region                 = "us-central1"
+zone                   = "us-central1-a"
+instance_name          = "jenkins-vm"
+machine_type           = "e2-standard-4"
+boot_disk_image        = "projects/debian-cloud/global/images/family/debian-12"
+boot_disk_size         = 50
+boot_disk_type         = "pd-standard"
+data_disk_size         = 100
+data_disk_type         = "pd-standard"
+subnetwork_self_link   = "projects/proptuity-webapp-dev/regions/us-central1/subnetworks/public-subnet-dev-us-central1"
+service_account_email  = "jenkins-gke-sa@proptuity-webapp-dev.iam.gserviceaccount.com"
+network_tags           = ["jenkins"]
